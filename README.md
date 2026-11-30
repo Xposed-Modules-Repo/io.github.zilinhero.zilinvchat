@@ -1,6 +1,7 @@
 # ZilinVchat
 
 **ZilinVchat** 是由 [zilinhero](https://github.com/zilinhero) 开发的 Android **微信增强模块**，兼容 **Vector / LSPosed**，基于 **libxposed API 102**。本项目为独立第三方作品，与微信及腾讯无官方关联。
+[![Telegram Group](https://img.shields.io/badge/Telegram-Join%20Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+9wTO1ydSpYJiZmRh)
 
 > **兼容性说明：** 目前主要在 **Pixel 9 Pro / Android 17 / Vector-LSPosed / Google Play 微信 8.0.79（versionCode 3183）** 上完成开发和真机验证。其他微信版本、设备及 Android 版本未经验证。微信内部类名和接口可能随更新发生变化。
 
