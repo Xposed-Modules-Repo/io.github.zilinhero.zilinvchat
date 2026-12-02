@@ -1,100 +1,85 @@
-
 # ZilinVchat
 
-**我的微信我做主 · Make WeChat Yours.**
+**我的微信我做主 · Make WeChat Yours**
 
-[![Telegram Group](https://img.shields.io/badge/Telegram-Join%20Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+9wTO1ydSpYJiZmRh)
+ZilinVchat 是一个基于 libxposed API 102 开发的 Android 微信增强模块，支持 Vector / LSPosed，提供丰富的界面定制、消息管理及媒体播放功能。
 
-**ZilinVchat** 是由 [zilinhero](https://github.com/zilinhero) 开发的 Android **微信增强模块**，兼容 **Vector / LSPosed**，基于 **libxposed API 102**。本项目为独立第三方作品，与微信及腾讯无官方关联。
+[![Telegram Group](https://img.shields.io/badge/Telegram-Join%20Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zilinvchat)
+[![Downloads](https://img.shields.io/github/downloads/zilinhero/ZilinVchat/total?style=for-the-badge&logo=github&logoColor=white&color=2EA44F)](https://github.com/zilinhero/ZilinVchat/releases)
 
-> **兼容性说明：** 目前主要在 **Pixel 9 Pro / Android 17 / Vector-LSPosed / Google Play 微信 8.0.79（versionCode 3183）** 上完成开发和真机验证。其他微信版本、设备及 Android 版本未经验证。微信内部类名和接口可能随更新发生变化。
+## 功能 | Features
 
-## 功能
+### 界面定制
 
-1. **「我」页面入口隐藏**：可分别隐藏「朋友圈」「作品」「表情」「小店与卡包」，不留空白行、不接受点击；首次进入页面时在绘制前隐藏，不影响「发现」页面。
-2. **查看并复制 WXID**：在好友资料页显示、复制 WXID。
-3. **默认发送原图**：选择图片时默认勾选原图。
-4. **放宽九图限制**：提高单次选图数量上限（目标 99 张，实际表现视微信版本而定）。
-5. **悬浮底部导航**：支持调整大小（10–200%）和透明度（0–100%）。
-6. **一键全部已读**：通过微信内部已读机制即时处理未读会话；按钮大小、透明度及位置可调。
-7. **语音转发**：可以转发收到的语音，也可以将自己已发出的语音再次转发给其他联系人；使用微信原生好友选择和发送流程，正常模式下保留原语音的显示时长。
-8. **语音时长伪装**：可设置显示为 1–60 秒；开启时优先于原语音时长。
-9. **屏蔽「正在输入」**：阻止发送自己的输入状态。
-10. **防撤回及本地提示**：保留对方尝试撤回的消息，灰色提示紧跟对应的原消息；自己撤回时由微信正常处理。
+1. 隐藏「我」页面入口：独立隐藏朋友圈、作品、表情、小店与卡包。
+2. 查看并复制好友 WXID。
+3. 默认勾选发送原图。
+4. 放宽单次选择九张图片的限制。
+5. 悬浮底部导航栏：支持大小及透明度调节。
 
-11. **视频默认2倍速**：打开或切换聊天视频后，等待当前原生播放器就绪并设置2倍速，保留手动调速。
-12. **语音默认2倍速**：收到的语音默认2倍速播放，使用微信原生播放器，支持连续播放。
+### 消息管理
 
-新增倍速开关默认关闭。每项功能可独立开启或关闭。部分设置修改后需彻底结束微信进程并重新打开。
+6. 一键全部已读：按钮大小、位置及透明度可调。
+7. 语音消息转发：支持收到及自己发出的语音。
+8. 语音时长伪装：支持设置为 1–60 秒。
+9. 屏蔽「正在输入」状态。
+10. 防止消息撤回及本地提示。
 
-## 运行要求
+### 媒体播放
 
-- Android 设备及可用的 Root / Vector / LSPosed 环境。
-- 兼容 **libxposed API 102** 的框架。
-- 已验证目标微信：**Google Play 微信 8.0.79（3183）**。
+11. 自定义语音消息播放倍速。
+12. 自定义默认视频播放倍速。
 
-模块应用 ID：`io.github.zilinhero.zilinvchat`  
-Xposed 模块入口：`io.github.zilinhero.zilinvchat.ZilinModule`  
-微信作用域：`com.tencent.mm`
+### 聊天列表美化（v1.2.0 新增）
 
-## 安装
+13. 隐藏会话分割线。
+14. 隐藏置顶会话灰色背景。
+15. 自定义聊天条目高度（50%–150%）。
+16. 自定义聊天头像大小（50%–150%）。
+17. 隐藏最后一条消息预览。
+18. 隐藏企业微信橙色标识。
 
-1. 从本项目的可信 Release 下载正式签名 APK，或通过 Android Studio 自行构建 APK。
-2. 安装 **ZilinVchat**，在 Vector/LSPosed 中启用它，并将作用域设置为 **微信 `com.tencent.mm`**。
-3. 打开 ZilinVchat，选择功能并确认设置已经 **成功同步到框架**。
-4. 强制停止微信后重新打开，验证相应功能。
+所有功能均可独立控制。聊天列表美化支持自由组合及一键恢复默认设置。
 
-### 设置打开了，但微信中没有生效？
+## 兼容性 | Compatibility
 
-先检查 ZilinVchat 是否已启用、作用域是否正确，以及设置页面是否显示同步成功。若模块在微信进程中已加载，但配置同步仍异常，可尝试用 ADB 启动一次设置页面，再重新同步：
+- 微信：Google Play 8.0.79（3183）
+- 测试设备：Pixel 9 Pro
+- 测试系统：Android 17
+- Hook 框架：Vector / LSPosed
+- Hook API：libxposed 102
 
-```powershell
-adb shell am force-stop io.github.zilinhero.zilinvchat
-adb shell am start -n io.github.zilinhero.zilinvchat/.MainActivity
-```
+其他微信版本及设备尚未验证。
 
-随后在 ZilinVchat 中点击重新同步，再强制停止并打开微信。此步骤只用于排查部分 Vector 环境中首次打开设置应用时的框架服务连接问题；并不意味着所有安装环境都需要 ADB。
+## 使用方法 | Installation
 
-## 从源码构建
+1. 下载并安装最新 Release APK。
+2. 在 Vector / LSPosed 中启用 ZilinVchat。
+3. 将模块作用域设置为微信（com.tencent.mm）。
+4. 通过框架的 App 列表打开模块设置页面。
+5. 根据个人需求开启功能，确认设置同步成功。
+6. 强制停止微信并重新打开。
 
-- 使用 Android Studio 打开仓库根目录，完成 Gradle 同步。
-- JDK：**17**；`compileSdk=37`，`minSdk=29`，`targetSdk=35`。
-- Android Gradle Plugin：**9.4.0**；libxposed `api/service 102.0.0`。
-- 在 Android Studio 中执行 **Build → Generate APKs**，或使用本地可用的 Gradle 构建工具。
-- 本仓库不包含 Gradle Wrapper；若需命令行 `./gradlew`，请先自行添加可信的官方 Wrapper。
-- 正式发布前须使用单独的、长期保留的签名密钥。**不要提交**签名文件、密钥口令、私人日志或聊天数据。
+## 注意事项 | Notes
 
-## 隐私与风险
+- 新增功能默认不改变微信原生界面。
+- 修改设置后，请重启微信。
+- 隐藏置顶会话灰色背景目前仅支持浅色模式。
+- 微信更新可能导致部分功能失效。
+- 本模块不包含开发者运营的数据上传服务。
 
-- 本模块运行于本机，部分功能需要访问微信的 UI、消息元信息、聊天数据库及本地语音文件。
-- 工程未声明 Android `INTERNET` 权限，也未配置开发者运营的数据上传服务；微信本身的联网行为不受此说明约束。
-- 防撤回提示会写入微信本地消息存储；使用前建议备份重要聊天数据。
-- 反馈问题时请对日志脱敏，不要公开私聊内容、联系人、WXID、语音文件、数据库或私人路径。
-- 依赖微信非公开实现；微信升级后可能失效或产生兼容性风险。
+## 源码与反馈 | Source & Feedback
 
-详细说明见 [隐私说明](docs/PRIVACY.md) 和 [测试清单](docs/TESTING.md)。
+- GitHub: https://github.com/zilinhero/ZilinVchat
+- Issues: https://github.com/zilinhero/ZilinVchat/issues
+- Telegram: https://t.me/zilinvchat
 
-## 反馈与社区 / Feedback & Community
+## 免责声明 | Disclaimer
 
-欢迎加入 ZilinVchat 社区，交流使用体验、讨论功能、反馈兼容性问题及获取项目更新信息。
+本项目为独立第三方项目，与腾讯及微信官方无关。使用本模块可能存在兼容性、稳定性及账号使用风险，请自行评估。
 
-- **Telegram 交流群：** [加入 ZilinVchat Community](https://t.me/+9wTO1ydSpYJiZmRh)
-- **问题反馈：** [GitHub Issues](https://github.com/zilinhero/ZilinVchat/issues)
-- **版本下载：** [GitHub Releases](https://github.com/zilinhero/ZilinVchat/releases)
-- **开发者：** [@zilinhero](https://github.com/zilinhero)
+## 支持开发 | Support
 
-反馈可复现的问题时，请说明设备、Android、微信及 Vector/LSPosed 版本，避免公开个人数据。
+开发不易，欢迎打赏。模块设置页面内提供自愿打赏入口。
 
-## 版本与发布 / Release
-
-- **当前项目版本：v1.1.0**。
-- **许可证：** MIT，参见 [LICENSE](LICENSE)。
-
----
-
-## 支持开发 / Support
-
-开发不易，欢迎打赏。完全自愿，不影响任何功能。
-
-
-**ZilinVchat — Make WeChat Yours.**
+**Make WeChat Yours.**
