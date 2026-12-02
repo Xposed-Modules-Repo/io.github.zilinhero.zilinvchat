@@ -74,6 +74,7 @@ ZilinVchat 是一个基于 libxposed API 102 开发的 Android 微信增强模�
 - GitHub: https://github.com/zilinhero/ZilinVchat
 - Issues: https://github.com/zilinhero/ZilinVchat/issues
 - Telegram: https://t.me/zilinvchat
+- QQ Group: [186569587](https://qun.qq.com/universal-share/share?ac=1&authKey=NUG3h2OBiG0g%2FCDy5FelL1X2njVsBcDu4bQ3qpryiurLFc4D7nwn3cKCFQccorQa&busi_data=eyJncm91cENvZGUiOiIxODY1Njk1ODciLCJ0b2tlbiI6IkVSSTNhOXV6endHV2lsamY4K3dGQUlOYzRxOEhJS3lqVHpxZkxFTW9EWmFaMjQ4djU4aXZZZy83WEtwMWFxV0kiLCJ1aW4iOiI5MDUyMzg4MzkifQ%3D%3D&data=UygWKvkWJdcBXIncyQiLrJhY8VMP5F5wbVpC2H9vng-YL-3xeeVmS9xnVVwd2qaN3Od917w1okO8HABtwT4Jgg&svctype=4&tempid=h5_group_info)
 
 ## 免责声明 | Disclaimer
 
