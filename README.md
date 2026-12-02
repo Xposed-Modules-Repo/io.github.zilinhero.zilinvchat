@@ -5,6 +5,7 @@
 ZilinVchat 是一个基于 libxposed API 102 开发的 Android 微信增强模块，支持 Vector / LSPosed，提供丰富的界面定制、消息管理及媒体播放功能。
 
 [![Telegram Group](https://img.shields.io/badge/Telegram-Join%20Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zilinvchat)
+[![QQ Group](https://img.shields.io/badge/QQ-186569587-12B7F5?style=for-the-badge&logo=qq&logoColor=white)](https://qun.qq.com/universal-share/share?ac=1&authKey=NUG3h2OBiG0g%2FCDy5FelL1X2njVsBcDu4bQ3qpryiurLFc4D7nwn3cKCFQccorQa&busi_data=eyJncm91cENvZGUiOiIxODY1Njk1ODciLCJ0b2tlbiI6IkVSSTNhOXV6endHV2lsamY4K3dGQUlOYzRxOEhJS3lqVHpxZkxFTW9EWmFaMjQ4djU4aXZZZy83WEtwMWFxV0kiLCJ1aW4iOiI5MDUyMzg4MzkifQ%3D%3D&data=UygWKvkWJdcBXIncyQiLrJhY8VMP5F5wbVpC2H9vng-YL-3xeeVmS9xnVVwd2qaN3Od917w1okO8HABtwT4Jgg&svctype=4&tempid=h5_group_info)
 [![Downloads](https://img.shields.io/github/downloads/zilinhero/ZilinVchat/total?style=for-the-badge&logo=github&logoColor=white&color=2EA44F)](https://github.com/zilinhero/ZilinVchat/releases)
 
 ## 功能 | Features
