@@ -1,1 +1,3 @@
-ZilinVchat - Android 微信增强模块，支持界面定制、语音转发、一键已读与防撤回。
+微信增强模块，支持界面精简、聊天列表美化、语音及视频倍速、语音转发、防撤回、一键已读、聊天记录 TXT 导出等功能。
+
+WeChat enhancement module featuring UI customization, playback speed control, voice forwarding, anti-recall, mark all as read, and chat history TXT export. Powered by libxposed API 102.
