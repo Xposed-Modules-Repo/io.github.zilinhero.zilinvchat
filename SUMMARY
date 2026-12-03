@@ -1,3 +1,1 @@
-微信增强模块，支持界面精简、聊天列表美化、语音及视频倍速、语音转发、防撤回、一键已读、聊天记录 TXT 导出等功能。
-
-WeChat enhancement module featuring UI customization, playback speed control, voice forwarding, anti-recall, mark all as read, and chat history TXT export. Powered by libxposed API 102.
+微信增强模块，适配 Google Play 微信 8.0.79 / 8.0.80，支持界面美化、语音转发、播放倍速、防撤回、一键全部已读、聊天记录导出及重要会话提醒等功能。基于 libxposed API 102。
