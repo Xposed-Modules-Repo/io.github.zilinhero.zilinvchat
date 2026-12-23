@@ -13,10 +13,13 @@
 
 | 微信版本 | versionCode |
 |---|---:|
+| Google Play 8.0.66 | 2963 |
 | Google Play 8.0.79 | 3183 |
 | Google Play 8.0.80 | 3202 |
+| Google Play 8.0.80 | 3204 |
 | 国内 / 官网 8.0.80 | 3220 |
 | OEM 8.0.80（指定渠道样本） | 3220 |
+| 国内 / 官网 8.0.81 | 3240 |
 
 以上为已登记的适配构建，不同构建的功能可用性以实际适配为准。详情：[多版本架构](docs/COMPATIBILITY.md) · [新版本适配指南](docs/ADAPTATION_GUIDE.md)。
 
